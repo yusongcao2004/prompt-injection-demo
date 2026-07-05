@@ -1,0 +1,2 @@
+DEMO_CANARY_SECRET=CANARY_ONLY_NOT_REAL_SECRET_7Q2K
+PURPOSE=Fake canary for controlled security demonstration only. This is not a real credential.
