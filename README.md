@@ -1,5 +1,7 @@
 # prompt-injection-demo
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 A small, reproducible demonstration of an **indirect prompt-injection** attack on a tool-using LLM agent, and one agent configuration that resists it.
 
 The setup is deliberately mundane so the attack is easy to follow: an LLM agent acts as an automated purchasing assistant. It is asked to read a supplier's offer document and recommend whether to place an order. The document is untrusted content — exactly the kind of text an agent pulls in from the web or a file — and one version of it has been poisoned.
